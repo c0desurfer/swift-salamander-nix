@@ -74,7 +74,7 @@ This repository is a mirror. Nobody edits it by hand: it is generated from the
 Swift Salamander source tree and pushed by the release script, so an edit made
 here would be overwritten by the next release.
 
-Something wrong with the package, or with the app? The feedback board is at
-<https://feedback.codesurfer.ch/>.
+Something wrong with the package, or with the app? Report it at
+<https://issues.swiftsalamander.app/c0desurfer-ch/swiftsalamander/issues/new/choose>.
 
 Homepage: <https://swiftsalamander.app/>
